@@ -1,0 +1,42 @@
+body {
+    /* margin: 0; */
+    /* position: relative; */
+    padding-top: 56px;
+    background-color: lightblue;
+  }
+  :target::before {
+    content: "";
+    display: block;
+    height: 56px;
+    margin: -10px 0 0;
+    /* background-color: red; */
+  }
+  #Home {
+    min-height: 100vh;
+    /* overflow-y: unset; */
+    background-color: rgb(31, 69, 47);
+    box-sizing: content-box;
+    font-size: 20px;
+  }
+  
+  #AboutMe {
+    min-height: 100vh;
+    background-color: rgb(74, 107, 107);
+    color: azure;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    /* line-height: 30vh; */
+    justify-content: center;
+  }
+  #Mission {
+    min-height: 100vh;
+    background-color: rgb(118, 234, 193);
+    color: gray;
+    text-align: center;
+  }
+  footer{
+    min-height: 10vh;
+   background-color: rgb(40, 73, 73);
+    color: azure;
+  }
